@@ -10,7 +10,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 // Команды, которые есть в cli.js отдельно от таблицы операций.
-const BUILTIN = new Set(['login', 'help']);
+const BUILTIN = new Set(['login', 'help', 'token']);
 const GLOBAL_FLAGS = new Set(['json', 'timeout', 'help', 'version']);
 
 /** Все .md набора, кроме voice/ (там свой автор и свои проверки) и служебных каталогов. */
